@@ -1,0 +1,141 @@
+services:
+  redis-7001:
+    image: redis:7.4-alpine
+    container_name: redis-7001
+    ports:
+      - "7001:7001"
+      - "17001:17001"
+    volumes:
+      - ./config/redis-7001.conf:/etc/redis/redis.conf
+      - redis-data-7001:/data
+    command: redis-server /etc/redis/redis.conf
+    networks:
+      redis-cluster-net:
+    restart: unless-stopped
+
+  redis-7002:
+    image: redis:7.4-alpine
+    container_name: redis-7002
+    ports:
+      - "7002:7002"
+      - "17002:17002"
+    volumes:
+      - ./config/redis-7002.conf:/etc/redis/redis.conf
+      - redis-data-7002:/data
+    command: redis-server /etc/redis/redis.conf
+    networks:
+      redis-cluster-net:
+    restart: unless-stopped
+
+  redis-7003:
+    image: redis:7.4-alpine
+    container_name: redis-7003
+    ports:
+      - "7003:7003"
+      - "17003:17003"
+    volumes:
+      - ./config/redis-7003.conf:/etc/redis/redis.conf
+      - redis-data-7003:/data
+    command: redis-server /etc/redis/redis.conf
+    networks:
+      redis-cluster-net:
+    restart: unless-stopped
+
+  redis-7004:
+    image: redis:7.4-alpine
+    container_name: redis-7004
+    ports:
+      - "7004:7004"
+      - "17004:17004"
+    volumes:
+      - ./config/redis-7004.conf:/etc/redis/redis.conf
+      - redis-data-7004:/data
+    command: redis-server /etc/redis/redis.conf
+    networks:
+      redis-cluster-net:
+    restart: unless-stopped
+
+  redis-7005:
+    image: redis:7.4-alpine
+    container_name: redis-7005
+    ports:
+      - "7005:7005"
+      - "17005:17005"
+    volumes:
+      - ./config/redis-7005.conf:/etc/redis/redis.conf
+      - redis-data-7005:/data
+    command: redis-server /etc/redis/redis.conf
+    networks:
+      redis-cluster-net:
+    restart: unless-stopped
+
+  redis-7006:
+    image: redis:7.4-alpine
+    container_name: redis-7006
+    ports:
+      - "7006:7006"
+      - "17006:17006"
+    volumes:
+      - ./config/redis-7006.conf:/etc/redis/redis.conf
+      - redis-data-7006:/data
+    command: redis-server /etc/redis/redis.conf
+    networks:
+      redis-cluster-net:
+    restart: unless-stopped
+
+  redis-7007:
+    image: redis:7.4-alpine
+    container_name: redis-7007
+    ports:
+      - "7007:7007"
+      - "17007:17007"
+    volumes:
+      - ./config/redis-7007.conf:/etc/redis/redis.conf
+      - redis-data-7007:/data
+    command: redis-server /etc/redis/redis.conf
+    networks:
+      redis-cluster-net:
+    restart: unless-stopped
+
+  redis-7008:
+    image: redis:7.4-alpine
+    container_name: redis-7008
+    ports:
+      - "7008:7008"
+      - "17008:17008"
+    volumes:
+      - ./config/redis-7008.conf:/etc/redis/redis.conf
+      - redis-data-7008:/data
+    command: redis-server /etc/redis/redis.conf
+    networks:
+      redis-cluster-net:
+    restart: unless-stopped
+
+  redis-7009:
+    image: redis:7.4-alpine
+    container_name: redis-7009
+    ports:
+      - "7009:7009"
+      - "17009:17009"
+    volumes:
+      - ./config/redis-7009.conf:/etc/redis/redis.conf
+      - redis-data-7009:/data
+    command: redis-server /etc/redis/redis.conf
+    networks:
+      redis-cluster-net:
+    restart: unless-stopped
+
+networks:
+  redis-cluster-net:
+    driver: bridge
+
+volumes:
+  redis-data-7001:
+  redis-data-7002:
+  redis-data-7003:
+  redis-data-7004:
+  redis-data-7005:
+  redis-data-7006:
+  redis-data-7007:
+  redis-data-7008:
+  redis-data-7009:
